@@ -1,0 +1,287 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(./images/image\ copy\ 4.png);
+}
+
+.wrapper {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.neptune-container {
+    position: absolute;
+    height: 850px;
+    width: 850px;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid white;
+}
+
+
+.neptune-container > img{
+    width: 50px;
+    height: 50px;
+    animation: neptune-rotation 53954ms linear infinite;
+}
+
+
+
+@keyframes neptune-rotation{
+    0%{
+        transform: rotate(0deg) translate(425px) rotate(0deg)
+
+    }
+100%{
+     transform: rotate(360deg) translate(425px) rotate(360deg)
+
+}
+
+}
+/* //////////////////////////////////////////////////////////// */
+
+
+.uranus-container {
+    position: absolute;
+    height: 750px;
+    width: 750px;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid white;
+}
+
+
+.uranus-container > img{
+    width: 75px;
+    height: 75px;
+    animation: uranus-rotation 37054ms linear infinite;
+}
+
+@keyframes uranus-rotation{
+    0%{
+        transform: rotate(0deg) translate(375px) rotate(0deg)
+
+    }
+100%{
+        transform: rotate(360deg) translate(375px) rotate(360deg)
+
+}
+
+}
+/* ////////////////////////////////////////////////////////////////////// */
+.saturn-container {
+    position: absolute;
+    height: 600px;
+    width: 600px;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid white;
+}
+
+
+.saturn-container > img{
+    width: 75px;
+    height: 75px;
+    animation: saturn-rotation 33218ms linear infinite;
+}
+@keyframes saturn-rotation{
+    0%{
+        transform: rotate(0deg) translate(300px) rotate(0deg)
+
+    }
+100%{
+     transform: rotate(360deg) translate(300px) rotate(360deg)
+
+}
+
+}
+
+
+/* /////////////////////////////////////////////////////////// */
+.jupiter-container {
+    position: absolute;
+    height: 500px;
+    width: 500px;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid white;
+}
+
+
+.jupiter-container > img{
+    width: 75px;
+    height: 75px;
+    animation: jupiter-rotation 27339ms linear infinite;
+}
+
+@keyframes jupiter-rotation{
+    0%{
+        transform: rotate(0deg) translate(250px) rotate(0deg)
+
+    }
+100%{
+     transform: rotate(360deg) translate(250px) rotate(360deg)
+
+}
+
+}
+/* /////////////////////////////////////////////////////////// */
+
+.mars-container {
+    position: absolute;
+    height: 400px;
+    width: 400px;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid white;
+}
+
+
+.mars-container > img{
+    width: 35px;
+    height: 35px;
+    animation: mars-rotation 12684ms linear infinite;
+}
+
+@keyframes mars-rotation{
+    0%{
+        transform: rotate(0deg) translate(200px) rotate(0deg)
+
+    }
+100%{
+     transform: rotate(360deg) translate(200px) rotate(360deg)
+
+}
+
+}
+/* /////////////////////////////////////////////////////////// */
+
+.earth-container {
+    position: absolute;
+    height: 350px;
+    width: 350px;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid white;
+}
+
+
+.earth-container > img{
+    width: 30px;
+    height: 30px;
+    animation: earth-rotation 11079ms linear infinite;
+}
+
+@keyframes earth-rotation{
+    0%{
+        transform: rotate(0deg) translate(175px) rotate(0deg)
+
+    }
+100%{
+     transform: rotate(360deg) translate(175px) rotate(360deg)
+
+}
+
+}
+/* //////////////////////////////////////////////////////////////////// */
+
+.venua-container {
+    position: absolute;
+    height: 300px;
+    width: 300px;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid white;
+}
+
+
+.venua-container > img{
+    width: 20px;
+    height: 20px;
+    animation: venua-rotation 7259ms linear infinite;
+}
+
+@keyframes venua-rotation{
+    0%{
+        transform: rotate(0deg) translate(150px) rotate(0deg)
+
+    }
+100%{
+     transform: rotate(360deg) translate(150px) rotate(360deg)
+
+}
+
+}
+/* ////////////////////////////////////////////////////////////// */
+.merrcury-container {
+    position: absolute;
+    height: 250px;
+    width: 250px;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid white;
+}
+
+
+.merrcury-container > img{
+    width: 15px;
+    height: 15px;
+    animation: merrcury-rotation 5768ms linear infinite;
+}
+
+@keyframes merrcury-rotation{
+    0%{
+        transform: rotate(0deg) translate(125px) rotate(0deg)
+
+    }
+100%{
+     transform: rotate(360deg) translate(125px) rotate(360deg)
+
+}
+
+}
+/* ////////////////////////////////////////////////////////// */
+.sun-container{
+    position: absolute;
+    height: 200px;
+    width: 200px;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sun-container > img{
+    height: 250px;
+    width: 250px;
+    border-radius: 100%;
+    background-color: transparent;
+   user-select: none;
+}
